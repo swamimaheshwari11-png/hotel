@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royale Nirvana Resort</title>
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HERO SECTION */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    background: url('bgimg.png') no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+}
+
+.hero-section .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+}
+
+/* NAVBAR */
+.navbar {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.reservation-btn {
+    border: 2px solid white;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* HERO CONTENT */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    margin-top: auto;
+    margin-bottom: 10%;
+    padding-left: 5%;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    line-height: 1.6;
+}
+
+/* AMENITIES */
+.amenities-section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.amenity-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.amenity-card h2 {
+    margin: 15px 0 10px;
+}
+
+.amenity-card p {
+    color: #666;
+}
+
+/* CTA SECTION */
+.hero-cta {
+    background: url('bgimg.png') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-cta .overlay {
+    background: rgba(0,0,0,0.5);
+    padding: 60px 20px;
+}
+
+.phone-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.phone-number {
+    font-size: 1.8rem;
+    color: white;
+    text-decoration: none;
+}
+
+/* FOOTER */
+.site-footer {
+    background: #fff;
+    padding: 50px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    color: #888;
+}
+
+
+
+/* TABLET */
+@media (max-width: 992px) {
+    .amenities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin: 10px 0;
+    }
+
+    .amenities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero-section">
+    <div class="overlay"></div>
+
+    <header class="navbar">
+        <div>Royale Nirvana Resort</div>
+
+        <nav class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="rooms.html">ROOMS</a>
+            <a href="amenities.html">AMENITIES</a>
+            <a href="contact us.html">CONTACT</a>
+        </nav>
+
+        <div class="reservation-btn">RESERVATION</div>
+    </header>
+
+    <div class="hero-content">
+        <h1>Amenities & Facilities</h1>
+        <p>We give you an environment to experience the best holiday.</p>
+    </div>
+</section>
+
+<!-- AMENITIES -->
+<section class="amenities-section">
+    <h1 class="section-title">Amenities</h1>
+
+    <div class="amenities-grid">
+
+        <div class="amenity-card">
+            <img src="img6.jpeg">
+            <h2>Swimming Pool</h2>
+            <p>Enjoy a beautiful swimming experience.</p>
+        </div>
+
+        <div class="amenity-card">
+            <img src="img4.jpeg">
+            <h2>Lawn</h2>
+            <p>Relax in our beautiful garden lawn.</p>
+        </div>
+
+        <div class="amenity-card">
+            <img src="img5.png">
+            <h2>Luxurious Rooms</h2>
+            <p>Comfortable and relaxing stay guaranteed.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="hero-cta">
+    <div class="overlay">
+        <h1>Plan an Unforgettable Experience at Royale Nirvana Today!</h1>
+        <p>We can help you fit your stay and experience within your allotted budget.</p>
+
+        <div class="phone-wrapper">
+            <button>Book Your Stay Now</button>
+            
+            <a href="tel:+918621042121" class="phone-number">
+                +91 8621042121
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-container">
+        <div>
+            <h3>Royale Nirvana Resort</h3>
+            <p>Goa, India</p>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>4567893425</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2023 Royale Nirvana Resort</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

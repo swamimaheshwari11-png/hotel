@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Royale Nirvana Resort</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+
+.main-header {
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    padding: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo {
+    font-family: 'Georgia', serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+
+.nav-btn { display: block; cursor: pointer; }
+.nav-btn i {
+    display: block; width: 25px; height: 3px;
+    background: white; margin: 5px 0;
+}
+
+#nav-check { display: none; }
+
+.nav-links {
+    position: absolute;
+    top: 60px; left: 0; width: 100%;
+    background: rgba(0,0,0,0.9);
+    display: none; list-style: none;
+    padding: 20px;
+}
+
+#nav-check:checked ~ .nav-links { display: block; }
+
+.nav-links li a {
+    color: white; text-decoration: none;
+    display: block; padding: 10px 0; font-size: 0.9rem;
+}
+
+.reservation-box { display: none; } 
+
+
+.hero-section {
+    background: url('bgimg.png') center/cover no-repeat;
+    height: 80vh;
+    color: white;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.4);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.hero-container { max-width: 600px; }
+
+h1 {
+    font-family: 'Georgia', serif;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+.contact-details {
+    padding: 20px;
+    background-color: #fdfdfb;
+    font-family: Arial, sans-serif;
+}
+
+.info-group {
+    margin-bottom: 30px;
+}
+
+.label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+.content {
+    margin: 0;
+    line-height: 1.4;
+}
+
+.highlight {
+    font-family: 'Georgia', serif; 
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #000;
+}
+.site-footer {
+  font-family: Arial, sans-serif;
+  color: #555;
+  background-color: #fff;
+  padding: 60px 20px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column; 
+  gap: 30px;
+}
+
+.brand-name, .section-title {
+  font-family: 'Georgia', serif; 
+  color: #333;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.address-info {
+  font-style: normal;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.phone-number {
+  font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .contact-info {
+    text-align: right; 
+  }
+}
+
+.footer-bottom {
+    margin-top: 80px;
+    padding: 25px 20px;
+    border-top: 1px solid #f1f1f1;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+
+@media (min-width: 768px) {
+    .nav-btn { display: none; }
+    
+    .nav-links {
+        display: flex !important;
+        position: static;
+        background: transparent;
+        width: auto;
+        gap: 20px;
+    }
+
+    .reservation-box {
+        display: block;
+        border: 1px solid white;
+        padding: 8px 15px;
+    }
+    
+    .reservation-box a {
+        color: white; text-decoration: none; font-size: 0.8rem;
+    }
+
+    h1 { font-size: 4.5rem; }
+    .contact-details {
+        padding: 40px 60px;
+    }
+    .highlight {
+        font-size: 1.3rem;
+    }
+    .footer-top {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .contact-col {
+        text-align: right; 
+    }
+
+
+}
+
+
+@media (min-width: 1024px) {
+    .main-header { padding: 30px 60px; }
+    .logo { font-size: 1.8rem; }
+    .nav-links { gap: 35px; }
+    .nav-links li a { font-size: 1rem; letter-spacing: 1px; }
+    .hero-overlay { padding-left: 60px; }
+    .hero-container { max-width: 450px; } 
+    .contact-details {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 60px 100px;
+    }
+    .highlight {
+        font-size: 1.5rem; 
+        max-width: 800px; }
+        .footer-top {
+        padding: 0 50px;
+    }
+    
+    .footer-column {
+        flex: 1;
+    }
+
+    .footer-text {
+        max-width: 300px; 
+    }
+
+
+}
+
+    </style>
+</head>
+<body>
+
+<header class="main-header">
+    <nav class="navbar">
+        <div class="logo">Royale Nirvana Resort</div>
+        
+        
+        <input type="checkbox" id="nav-check">
+        <label for="nav-check" class="nav-btn">
+            <i></i><i></i><i></i>
+        </label>
+        
+        <ul class="nav-links">
+           <li><a href="index.html">HOME</a></li>
+                <li><a href="rooms.html">ROOMS</a></li>
+                <li><a href="amenities.html">AMENITIES</a></li>
+                <li><a href="contact us.html">CONTACT</a></li>
+        </ul>
+
+        <div class="reservation-box">
+            <a href="#">RESERVATION</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero-section">
+    <div class="hero-overlay">
+        <div class="hero-container">
+            <h1>Contact Us</h1>
+            <p>Do you want to enquire about our pricing, current offers and arrangements we can help you with? Give us a call or send in your concerns through the form below.</p>
+        </div>
+    </div>
+</section>
+<main>
+    <section class="contact-details">
+    <div class="info-group">
+        <span class="label">Reception Office</span>
+        <p class="content highlight">Royale Nirvana Boutique Resort, Survey No 221/3, Diwan Bhatt, Arpora, Goa 403516</p>
+    </div>
+
+    <div class="info-group">
+        <span class="label">Reception Hours</span>
+        <p class="content highlight">7:30 AM – 11:00 PM</p>
+    </div>
+
+    <div class="info-group">
+        <span class="label">Contact</span>
+        <p class="content highlight">+91 8621042121</p>
+        <p class="content highlight">info@royalenirvanaresort.in</p>
+    </div>
+</section>
+
+</main>
+<footer class="site-footer">
+    <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h2 class="brand-name">Royale Nirvana Resort</h2>
+      <address class="address-info">
+        Royale Nirvana Boutique Resort,<br>
+        Survey No 221/3, Diwan Bhatt,<br>
+        Arpora, Goa 403516
+      </address>
+    </div>
+
+    <div class="footer-section contact-info">
+      <h2 class="section-title">Contact</h2>
+      <p class="phone-number">+91 86210 42121</p>
+    </div>
+  </div>
+</footer>
+
+    
+    <div class="footer-bottom">
+        <p>Copyright © 2023 Royale Nirvana Resort | Powered by Royale Nirvana Resort</p>
+    </div>
+</footer>
+
+
+
+</body>
+</html>

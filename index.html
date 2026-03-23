@@ -1,0 +1,694 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Royale Nirvana Resort</title>
+    <style>
+        
+body { font-family: sans-serif; margin: 0; }
+
+header {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px; 
+    background: rgba(0,0,0,0.8); 
+    color: white;
+}
+.desktop-nav a{
+    text-decoration:none ;
+    color: white;
+    margin: 10px;
+}
+
+
+.hero {
+    height: 80vh; 
+    background:  url('./bgimg.png') center/cover;
+    display: flex; 
+    align-items: center; 
+    padding: 20px; 
+    color: white;
+}
+
+.hero-content h1 { 
+    font-size: 2.5rem; 
+}
+.btn-book { 
+    background: white; 
+    color: black; 
+    padding: 10px 20px;
+    text-decoration: none; 
+}
+body { 
+    font-family: 'Georgia', serif; 
+    color: #333; 
+    margin: 0; 
+    background-color: #fcfbf7; }
+.container1 { 
+    padding: 20px; 
+    display: grid; 
+    gap: 40px; }
+img { 
+    width: 100%; 
+    height: auto; 
+    display: block; }
+.title { 
+    font-size: 2rem; 
+    margin-top: 0; 
+    color: #1a1a1a; }
+.description, .sub-text { 
+    line-height: 1.6; 
+    color: #555; }
+.contact-btn {
+    display: inline-block;
+    background-color: #ffcc66; 
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+body {
+    font-family: 'Times New Roman', serif; 
+    background-color: #fdfbf7;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.header-content {
+    max-width: 800px;
+    margin-bottom: 50px;
+}
+.header-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+.header-content p {
+    color: #666;
+    line-height: 1.5;
+}
+.amenities-grid {
+    display: grid;
+    gap: 30px;
+    
+    grid-template-columns: 1fr;
+}
+.amenity-card img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover;
+}
+.amenity-card h3 {
+    font-size: 1.6rem;
+    margin: 20px 0 10px;
+}
+.amenity-card p {
+    color: #777;
+    font-size: 0.95rem;
+}
+body {
+    font-family: 'Playfair Display', serif; /* Use a serif font for that resort feel */
+    background-color: #fdfbf7;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+.gallery-header h2 { 
+    font-size: 2.5rem; margin-bottom: 10px;
+ }
+.gallery-header p { 
+    color: #666; margin-bottom: 40px; 
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 15px;
+}
+
+.gallery-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+body {
+    background-color: #fcfbf7; 
+    margin: 0;
+    padding: 15px;
+}
+.gallery-container {
+    display: grid;
+    grid-template-columns: 1fr; 
+    
+    gap: 15px;
+    max-width: 1200px;
+    margin-top: 40px;
+}
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover; 
+    
+}
+.side-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+body {
+    background-color: #fcfbf7; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4d4d4d;
+    padding: 20px;
+    margin: 0;
+}
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.header h1 {
+    font-family: 'Georgia', serif;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 column for mobile */
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.stars {
+    color: #fbc02d; /* Gold stars */
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+.card p {
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+.author {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #777;
+    text-transform: uppercase;
+}
+.btn-container {
+    text-align: center;
+    margin-top: 60px;
+}
+.read-btn {
+    background-color: #ffcc66;
+    color: white;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+.cta-section {
+    position: relative;
+    min-height: 400px;
+    background: url('img4.jpeg') center/cover no-repeat;
+    color: #ffffff;
+    font-family: 'Georgia', serif; 
+}
+cta-overlay {
+    background-color: rgba(0, 0, 0, 0.6); 
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+.cta-content { max-width: 900px; }
+
+h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+.sub-text {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+.book-now {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+.phone-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+.phone-icon { 
+    margin-right: 15px; font-size: 1.5rem; 
+}
+.site-footer {
+    background-color: #ffffff;
+    color: #555555;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 60px 20px 20px;
+    border-top: 1px solid #f0f0f0;
+}
+.footer-container {
+    display: flex;
+    flex-direction: column; 
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+.footer-column h3 {
+    font-family: 'Georgia', serif;
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+.footer-column address, 
+.footer-column p {
+    font-style: normal;
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+.contact-info a {
+    color: inherit;
+    text-decoration: none;
+}
+.footer-bottom {
+    margin-top: 80px;
+    padding-top: 20px;
+    border-top: 1px solid #eeeeee;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+
+
+
+
+
+
+
+
+@media (min-width: 768px) {
+    .hero-content { 
+        max-width: 60%;
+     }
+    .hero-content h1 { 
+        font-size: 3.5rem;
+     }
+    .container1 {
+        grid-template-columns: 1fr 1fr; 
+        align-items: start;
+        padding: 60px;
+    }
+    .column:first-child { 
+        order: 1; 
+    }
+    .column:last-child { 
+        order: 2; 
+    }
+    .amenities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .gallery-grid {
+        grid-template-columns: 1fr 2fr; 
+        
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: left;
+    }
+    .side-column {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .large {
+        height: 100%; 
+        
+        min-height: 500px;
+    }
+    .gallery-header {
+        text-align: center;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .side-gallery {
+        grid-template-columns: 1fr 1fr; 
+        
+    }
+    .header h1 { font-size: 3.5rem; }
+    
+    .testimonial-grid {
+        grid-template-columns: 1fr 1fr; 
+        column-gap: 80px;
+        row-gap: 50px;
+        padding: 40px;
+    }
+     h1 { 
+        font-size: 2.5rem; 
+    }
+    .sub-text {
+         font-size: 1.2rem;
+         }
+    .cta-section {
+         min-height: 500px; 
+        }
+    .phone-link {
+         font-size: 2.5rem;
+         }
+    .footer-container {
+        flex-direction: row; 
+        justify-content: space-between;
+    }
+    .footer-column {
+        flex: 1;
+    }
+
+
+    
+
+}
+
+
+@media (min-width: 1200px) {
+    header { 
+        padding: 20px 50px; 
+    }
+    .desktop-nav { 
+        display: block; 
+    }
+    .desktop-nav a { 
+        margin: 0 15px; 
+        color: white; 
+        text-decoration: none; }
+    .hero-content h1 { 
+        font-size: 5rem; 
+    }
+    .container1 {
+        max-width: 1200px;
+        margin: 0 auto;
+        gap: 80px; 
+    }
+    .title { 
+        font-size: 3rem;
+     }
+    .secondary-img { 
+        margin-top: 40px; 
+    }
+    .amenities-grid {
+        grid-template-columns: repeat(3, 1fr); 
+    }
+    .header-content {
+        padding-left: 20px;
+    }
+    .gallery-container {
+        grid-template-columns: 2fr 1fr;
+        align-items: stretch;
+    }
+
+    .side-gallery {
+        grid-template-columns: 1fr; 
+        height: 100%;
+    }
+    .main-image img {
+        height: 100%; 
+        min-height: 500px;
+    }
+
+    .side-item img {
+        height: calc(50% - 7.5px); 
+        height: 242.5px; 
+    }
+     h1 { 
+        font-size: 3.5rem; 
+    }
+    .cta-section {
+         min-height: 600px;
+         }
+    .phone-link { 
+        font-size: 4rem; 
+    }
+    .site-footer {
+        padding: 80px 100px 30px;
+    }
+    
+    .footer-column:last-child {
+        text-align: right; 
+    }
+
+
+}
+
+    </style>
+</head>
+<body>
+    <section id="container">
+    <header>
+        <div class="logo">Royale Nirvana Resort</div>
+        <nav class="desktop-nav">
+            <a href="index.html">HOME</a>
+            <a href="rooms.html">ROOMS</a>
+            <a href="amenities.html">AMENITIES</a>
+            <a href="contact us.html">CONTACT</a>
+        </nav>
+        <a href="#" class="btn-reservation">RESERVATION</a>
+    </header>
+    
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>The Perfect Hotel in Goa</h1>
+            <p>If you are looking for a perfect holiday experience with memories to cherish you are at the right place. Let's plan a reasonable stay for you.</p>
+            <a href="#" class="btn-book">BOOK YOUR STAY NOW</a>
+        </div>
+    </section>
+    <main>
+    <section class="goa-section">
+      <div class="container1">
+        
+        <div class="column">
+            <img src="img1.jpg" alt="Aerial view of Goa beach" class="main-img">
+            <p class="sub-text">
+                Surrounded by scenic beauty and attractive tourist attractions. 
+                We can also help you arrange transport facilities for an easier commute to nearby places.
+            </p>
+            <a href="#" class="contact-btn">CONTACT US</a>
+        </div>
+
+        
+        <div class="column">
+            <h2 class="title">Immerse Yourself in the Vibrant Life of Goa</h2>
+            <p class="description">
+                We will guide you through the true essence of Goa, from living amidst the locals to savoring the authentic Goan cuisine. With its beautiful beaches and lively nightlife, you are guaranteed to return home with unforgettable memories and extraordinary experiences.
+            </p>
+            <img src="img2.jpg" alt="Palm trees at beach" class="secondary-img">
+        </div>
+      </div>
+    </section>
+
+    <section class="amenities-section">
+    <div class="header-content">
+        <h1>Amenities & Facilities</h1>
+        <p>If you are looking for a relaxing, refreshing and rejuvenating experience altogether, we offer all of that under one roof.</p>
+    </div>
+
+    <div class="amenities-grid">
+        
+        <div class="amenity-card">
+            <div class="image-wrapper">
+                <img src="swiming pool.jpg" alt="Swimming Pool">
+            </div>
+            <h3>Swimming Pool</h3>
+            <p>
+                Experience the joy of swimming pool that gives you a nice picturesque view.</p>
+        </div>
+
+        
+        <div class="amenity-card">
+            <div class="image-wrapper">
+                <img src="img4.jpeg" alt="Lawn area">
+            </div>
+            <h3>Lawn</h3>
+            <p>Start your day with a complimentary breakfast buffet, featuring a variety of hot and cold dishes, tea, and coffee in our beautiful lawn</p>
+        </div>
+
+        
+          <div class="amenity-card">
+            <div class="image-wrapper">
+                <img src="img5.png" alt="Luxurious Rooms">
+            </div>
+            <h3>Luxurious Rooms</h3>
+            <p>Our rooms are more than just a place to stay. The relaxing ambience will keep you happy all through.</p>
+          </div>
+        </div>
+    </section>
+    <section class="gallery-section">
+       <div class="gallery-header">
+           <h2>Our Inside Pictures</h2>
+           <p>Take a look at some pretty pictures captured in and around our premises.</p>
+        </div>
+
+       <div class="gallery-grid">
+           <div class="side-column">
+              <img src="img6.jpeg" alt="Top view of pool" class="gallery-img">
+              <img src="img7.png" alt="Hotel interior" class="gallery-img">
+            </div>
+            <div class="main-column">
+              <img src="img8.jpeg" alt="Resort exterior and pool" class="gallery-img large">
+            <div>
+        </div>
+    </section>
+
+    <section class="gallery-container">
+
+        <div class="main-image">
+           <img src="img9.png" alt="Hotel Bedroom">
+        </div>
+
+    
+        
+        <div class="side-gallery">
+            <div class="side-item">
+               <img src="img4.jpeg" alt="Outdoor Seating Area">
+            </div>
+            <div class="side-item">
+                <img src="img11.png" alt="Balcony and Stairs">
+            </div>
+        </div>
+    </section>
+  
+    <section class="testimonial-section">
+    <div class="header">
+        <h1>What Our Guests Say</h1>
+        <p>We take pride in serving our guests with the best experience. Read what they say.</p>
+    </div>
+
+    <div class="testimonial-grid">
+       
+        <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Nice rooms & hotel owner Ashok guide us very well. Rooms are very close to beaches and party places. Food and service is very good. Swimming pool is so clean and nice...</p>
+            <span class="author">VISHWAS SM</span>
+        </div>
+
+        
+        <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Best resort in goa, rooms are very cleaned, and spacious and having seat out area and all rooms are facing pool. Pool are very cleaned and beautiful...</p>
+            <span class="author">SAHIDUL MANDAL</span>
+        </div>
+
+       
+        <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Good location, service was good we had booked 6 rooms for 6 days. Mr. Ashok was very friendly and helpful and ensured customer satisfaction...</p>
+            <span class="author">RAVI KUMAR</span>
+        </div>
+
+        
+        <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Very beautiful resort love to stay here with friends. We enjoyed a lot. Nice swimming pool. Owner Mr Ashok is very helpful. He is always available at reception...</p>
+            <span class="author">PANKAJ DHULAP</span>
+        </div>
+    </div>
+    
+            <div class="btn-container">
+                <a href="#" class="read-btn">READ REVIEWS</a>
+            </div>
+     
+   </section>
+     <section class="cta-section">
+        <div class="cta-overlay">
+            <div class="cta-content">
+                <h1>Plan an Unforgettable Experience in Royal Nirvana Resort Today!</h1>
+                <p class="sub-text">We can help you fit your stay and experience within your allotted budget.</p>
+            
+                    <div class="booking-info">
+                       <span class="book-now">BOOK YOUR STAY NOW</span>
+                       <a href="tel:+918621042121" class="phone-link">
+                       <span class="phone-icon">📞</span>
+                       +91 8621042121
+                        </a>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+
+     
+    
+     
+
+</main>
+<footer class="site-footer">
+    <div class="footer-container">
+        
+        
+        <div class="footer-column">
+            <h3>Royale Nirvana Resort</h3>
+            <address>
+                Royale Nirvana Boutique<br>
+                Resort, Survey No 221/3,<br>
+                Diwan Bhatt, Arpora, Goa<br>
+                403516
+            </address>
+        </div>
+
+       
+        <div class="footer-column contact-info">
+            <h3>Contact</h3>
+            <p><a href="tel:+918621042121">+91 8621042121</a></p>
+        </div>
+    </div>
+
+    
+    <div class="footer-bottom">
+        <p>Copyright © 2023 Royale Nirvana Resort | Powered by Royale Nirvana Resort</p>
+    </div>
+</footer>
+
+
+
+
+
+   
+
+
+
+
+
+
+</section>
+
+</body>
+</html>
